@@ -1,0 +1,273 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="OBBURXzdyLluhJLwR7eM">
+    <mxGraphModel dx="1525" dy="2388" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sypwqgLtJayX-hGNAPos-62" parent="1" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fixedHeader=1;tableRender=collapsed;" value="" vertex="1">
+          <mxGeometry height="920" width="570" x="140" y="-1030" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-63" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-64" parent="sypwqgLtJayX-hGNAPos-63" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;b&gt;Nama use case&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-65" parent="sypwqgLtJayX-hGNAPos-63" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="LAB-UC03 Ajukan Peminjaman&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-66" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-67" parent="sypwqgLtJayX-hGNAPos-66" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;b&gt;Aktor&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-68" parent="sypwqgLtJayX-hGNAPos-66" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Peminjam (berlaku untuk Mahasiswa dan&lt;br/&gt;Dosen)&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-69" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-70" parent="sypwqgLtJayX-hGNAPos-69" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;b&gt;Tujuan&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-71" parent="sypwqgLtJayX-hGNAPos-69" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Pengajuan peminjaman tercatat dan dapat&lt;br/&gt;diproses oleh petugas" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-72" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="570" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-73" parent="sypwqgLtJayX-hGNAPos-72" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;b&gt;Deskripsi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="280" as="geometry">
+            <mxRectangle height="50" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-74" parent="sypwqgLtJayX-hGNAPos-72" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Peminjam memilih peralatan yang tersedia,&lt;br/&gt;mengisi data peminjaman, dan mengirim&lt;br/&gt;pengajuan" vertex="1">
+          <mxGeometry height="50" width="290" x="280" as="geometry">
+            <mxRectangle height="50" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-75" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-76" parent="sypwqgLtJayX-hGNAPos-75" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;b&gt;Kegiatan&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-77" parent="sypwqgLtJayX-hGNAPos-75" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;b&gt;Respon sistem&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-81" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-82" parent="sypwqgLtJayX-hGNAPos-81" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;rowspan=1;colspan=2;" value="&lt;b&gt;Skenario Normal&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="570" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-83" parent="sypwqgLtJayX-hGNAPos-81" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1" visible="0">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-84" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-85" parent="sypwqgLtJayX-hGNAPos-84" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="1. Peminjam memilih peralatan&lt;br/&gt;yang akan dipinjam" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-86" parent="sypwqgLtJayX-hGNAPos-84" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-87" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-88" parent="sypwqgLtJayX-hGNAPos-87" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-89" parent="sypwqgLtJayX-hGNAPos-87" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="2. Sistem menjalankan Periksa Ketersediaan&lt;br/&gt;(lihat Tabel skenario LAB-UC04)" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-90" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="60" width="570" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-91" parent="sypwqgLtJayX-hGNAPos-90" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="3. Peminjam mengisi tanggal&lt;br/&gt;pinjam, tanggal rencana&lt;br/&gt;kembali, dan keperluan&lt;br/&gt;peminjaman" vertex="1">
+          <mxGeometry height="60" width="280" as="geometry">
+            <mxRectangle height="60" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-92" parent="sypwqgLtJayX-hGNAPos-90" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="60" width="290" x="280" as="geometry">
+            <mxRectangle height="60" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-93" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-94" parent="sypwqgLtJayX-hGNAPos-93" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-95" parent="sypwqgLtJayX-hGNAPos-93" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="4. Sistem memeriksa kelengkapan isian dan&lt;br/&gt;menampilkan ringkasan pengajuan&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-96" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-97" parent="sypwqgLtJayX-hGNAPos-96" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="5. Peminjam mengirim&lt;br/&gt;pengajuan" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-98" parent="sypwqgLtJayX-hGNAPos-96" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-99" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="60" width="570" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-100" parent="sypwqgLtJayX-hGNAPos-99" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="60" width="280" as="geometry">
+            <mxRectangle height="60" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-101" parent="sypwqgLtJayX-hGNAPos-99" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="6. Sistem menyimpan pengajuan dengan status&lt;br/&gt;Menunggu Keputusan dan menampilkan nomor&lt;br/&gt;pengajuan" vertex="1">
+          <mxGeometry height="60" width="290" x="280" as="geometry">
+            <mxRectangle height="60" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-102" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-103" parent="sypwqgLtJayX-hGNAPos-102" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;rowspan=1;colspan=2;" value="&lt;b&gt;Skenario Alternative&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="570" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-104" parent="sypwqgLtJayX-hGNAPos-102" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1" visible="0">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-105" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="570" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-106" parent="sypwqgLtJayX-hGNAPos-105" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="7. Peralatan yang dipilih tidak&lt;br/&gt;tersedia (cabang dari langkah&lt;br/&gt;2)&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="280" as="geometry">
+            <mxRectangle height="50" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-107" parent="sypwqgLtJayX-hGNAPos-105" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="50" width="290" x="280" as="geometry">
+            <mxRectangle height="50" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-108" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="40" width="570" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-109" parent="sypwqgLtJayX-hGNAPos-108" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="40" width="280" as="geometry">
+            <mxRectangle height="40" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-110" parent="sypwqgLtJayX-hGNAPos-108" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="8. Sistem menampilkan pesan peralatan tidak&lt;br/&gt;tersedia dan pengajuan tidak dilanjutkan" vertex="1">
+          <mxGeometry height="40" width="290" x="280" as="geometry">
+            <mxRectangle height="40" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-111" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="570" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-112" parent="sypwqgLtJayX-hGNAPos-111" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;9.Isian pengajuan tidak&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;lengkap (cabang dari langkah&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" as="geometry">
+            <mxRectangle height="50" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-113" parent="sypwqgLtJayX-hGNAPos-111" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="50" width="290" x="280" as="geometry">
+            <mxRectangle height="50" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-114" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="570" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-115" parent="sypwqgLtJayX-hGNAPos-114" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="50" width="280" as="geometry">
+            <mxRectangle height="50" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-116" parent="sypwqgLtJayX-hGNAPos-114" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="10. Sistem menampilkan pesan isian belum&lt;br/&gt;lengkap dan meminta peminjam melengkapi&lt;br/&gt;isian&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="290" x="280" as="geometry">
+            <mxRectangle height="50" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-117" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="60" width="570" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-118" parent="sypwqgLtJayX-hGNAPos-117" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;11. Peminjam memilih cetak&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;bukti, dengan condition&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;[mahasiswa memilih cetak] dan&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;extension point Bukti&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;pengajuan tersedia (extend&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;LAB-UC05 Cetak Bukti&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Pengajuan; lihat Tabel&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;skenario LAB-UC05)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="280" as="geometry">
+            <mxRectangle height="60" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-119" parent="sypwqgLtJayX-hGNAPos-117" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="60" width="290" x="280" as="geometry">
+            <mxRectangle height="60" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-120" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" value="" vertex="1">
+          <mxGeometry height="50" width="570" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-121" parent="sypwqgLtJayX-hGNAPos-120" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="" vertex="1">
+          <mxGeometry height="50" width="280" as="geometry">
+            <mxRectangle height="50" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-122" parent="sypwqgLtJayX-hGNAPos-120" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="12. Sistem menampilkan bukti pengajuan&lt;br/&gt;dengan nomor pengajuan sesuai Tabel&lt;br/&gt;skenario LAB-UC05&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="290" x="280" as="geometry">
+            <mxRectangle height="50" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-145" parent="sypwqgLtJayX-hGNAPos-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fixedHeader=1;" vertex="1">
+          <mxGeometry height="50" width="570" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-146" parent="sypwqgLtJayX-hGNAPos-145" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="&lt;b&gt;&lt;br&gt;Skenario Akhir&lt;br&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="280" as="geometry">
+            <mxRectangle height="50" width="280" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sypwqgLtJayX-hGNAPos-147" parent="sypwqgLtJayX-hGNAPos-145" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;" value="Use case selesai jika pengajuan tersimpan&lt;br/&gt;dengan status Menunggu Keputusan; jika&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="290" x="280" as="geometry">
+            <mxRectangle height="50" width="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
