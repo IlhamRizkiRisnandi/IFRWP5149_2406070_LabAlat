@@ -1,0 +1,70 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="XDkUFNXZ0MoS3dYy5JD3">
+    <mxGraphModel dx="1269" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys-bound" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;spacingTop=10;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="Sistem Informasi Peminjaman dan Pengembalian Peralatan Laboratorium Kampus" vertex="1">
+          <mxGeometry height="560" width="630" x="190" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="act-mhs" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Mahasiswa" vertex="1">
+          <mxGeometry height="60" width="30" x="80" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="act-petugas" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Petugas Laboratorium" vertex="1">
+          <mxGeometry height="60" width="30" x="910" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="act-kepala" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Kepala Laboratorium" vertex="1">
+          <mxGeometry height="60" width="30" x="910" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-01" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Lihat Ketersediaan Peralatan" vertex="1">
+          <mxGeometry height="65" width="165" x="250" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-03" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Ajukan Peminjaman" vertex="1">
+          <mxGeometry height="65" width="165" x="250" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-05" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Cetak Bukti Pengajuan" vertex="1">
+          <mxGeometry height="65" width="165" x="250" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-02" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Kelola Data Peralatan" vertex="1">
+          <mxGeometry height="65" width="165" x="580" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-04" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Periksa Ketersediaan" vertex="1">
+          <mxGeometry height="65" width="165" x="580" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-06" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Proses Keputusan Peminjaman" vertex="1">
+          <mxGeometry height="65" width="165" x="580" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-07" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Lihat Laporan Peminjaman" vertex="1">
+          <mxGeometry height="65" width="165" x="580" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="note-ext" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" value="condition: [mahasiswa memilih cetak]&lt;br&gt;extension point: Bukti pengajuan tersedia" vertex="1">
+          <mxGeometry height="40" width="220" x="340" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-mhs-01" edge="1" parent="1" source="act-mhs" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="uc-01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-mhs-03" edge="1" parent="1" source="act-mhs" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="uc-03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-mhs-05" edge="1" parent="1" source="act-mhs" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="uc-05">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-ptg-02" edge="1" parent="1" source="act-petugas" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="uc-02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-ptg-06" edge="1" parent="1" source="act-petugas" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="uc-06">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-kpl-07" edge="1" parent="1" source="act-kepala" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="uc-07">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-inc" edge="1" parent="1" source="uc-03" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;verticalAlign=bottom;" target="uc-04" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-ext" edge="1" parent="1" source="uc-05" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;align=right;labelBackgroundColor=#ffffff;" target="uc-03" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

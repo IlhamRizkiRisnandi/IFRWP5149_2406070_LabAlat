@@ -1,0 +1,135 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="IAhyFuzv-jJNZiasaWBT">
+    <mxGraphModel dx="3173" dy="1565" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p04-sia-bound" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=13;spacingTop=10;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="Sistem Informasi Akademik" vertex="1">
+          <mxGeometry height="810" width="810" x="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sia-mhs" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Mahasiswa" vertex="1">
+          <mxGeometry height="60" width="30" x="70" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="sia-civitas" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Civitas Akademika" vertex="1">
+          <mxGeometry height="60" width="30" x="70" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="sia-dosen" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Dosen" vertex="1">
+          <mxGeometry height="60" width="30" x="70" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="sia-dw" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Dosen Wali" vertex="1">
+          <mxGeometry height="60" width="30" x="1090" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="sia-admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" value="Admin Akademik" vertex="1">
+          <mxGeometry height="60" width="30" x="1090" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc01" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Lihat Jadwal Kuliah" vertex="1">
+          <mxGeometry height="55" width="160" x="260" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc05" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Unduh Bukti Pengajuan KRS" vertex="1">
+          <mxGeometry height="55" width="175" x="260" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc03" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Ajukan KRS" vertex="1">
+          <mxGeometry height="55" width="160" x="260" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc04" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Validasi KRS" vertex="1">
+          <mxGeometry height="55" width="155" x="535" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc06" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Proses Keputusan KRS" vertex="1">
+          <mxGeometry height="55" width="165" x="785" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc02" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Kelola Jadwal Kuliah" vertex="1">
+          <mxGeometry height="55" width="165" x="785" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc07" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Lihat Kalender Akademik" vertex="1">
+          <mxGeometry height="55" width="165" x="260" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc09" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Lihat KHS" vertex="1">
+          <mxGeometry height="55" width="160" x="260" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-co02" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;dashPattern=6 4;fillColor=#ffffff;strokeColor=#000000;" value="Lihat KHS" vertex="1">
+          <mxGeometry height="55" width="155" x="495" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc08" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Input Nilai Mata Kuliah" vertex="1">
+          <mxGeometry height="55" width="165" x="260" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-co01" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;dashPattern=6 4;fillColor=#ffffff;strokeColor=#000000;" value="Input Nilai Mata Kuliah" vertex="1">
+          <mxGeometry height="55" width="165" x="260" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Tambah Data Mahasiswa" vertex="1">
+          <mxGeometry height="50" width="165" x="530" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Ubah Data Mahasiswa" vertex="1">
+          <mxGeometry height="50" width="165" x="530" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Hapus Data Mahasiswa" vertex="1">
+          <mxGeometry height="50" width="165" x="530" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-uc10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="Kelola Data Mahasiswa" vertex="1">
+          <mxGeometry height="55" width="170" x="785" y="642" as="geometry" />
+        </mxCell>
+        <mxCell id="p04-sia-note-ext" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=10;" value="condition: [mahasiswa memilih unduh]&lt;br&gt;extension point: Bukti pengajuan tersedia" vertex="1">
+          <mxGeometry height="35" width="210" x="345" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="gen-sia-mhs" edge="1" parent="1" source="sia-mhs" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;strokeColor=#000000;" target="sia-civitas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen-sia-dsn" edge="1" parent="1" source="sia-dosen" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;strokeColor=#000000;" target="sia-civitas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-mhs-01" edge="1" parent="1" source="sia-mhs" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-mhs-05" edge="1" parent="1" source="sia-mhs" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc05">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-mhs-03" edge="1" parent="1" source="sia-mhs" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-mhs-09" edge="1" parent="1" source="sia-mhs" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc09">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="210" />
+              <mxPoint x="225" y="512" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ass-sia-civ-07" edge="1" parent="1" source="sia-civitas" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc07">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-dsn-08" edge="1" parent="1" source="sia-dosen" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc08">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-dw-06" edge="1" parent="1" source="sia-dw" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc06">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-adm-02" edge="1" parent="1" source="sia-admin" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ass-sia-adm-10" edge="1" parent="1" source="sia-admin" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-sia-03-04" edge="1" parent="1" source="p04-sia-uc03" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;verticalAlign=bottom;" target="p04-sia-uc04" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-sia-05-03" edge="1" parent="1" source="p04-sia-uc05" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;align=right;labelBackgroundColor=#ffffff;" target="p04-sia-uc03" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen-sia-11-10" edge="1" parent="1" source="p04-sia-uc11" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen-sia-12-10" edge="1" parent="1" source="p04-sia-uc12" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen-sia-13-10" edge="1" parent="1" source="p04-sia-uc13" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="real-sia-co01" edge="1" parent="1" source="p04-sia-co01" style="endArrow=block;endSize=14;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc08">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="real-sia-co02" edge="1" parent="1" source="p04-sia-co02" style="endArrow=block;endSize=14;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#000000;" target="p04-sia-uc09">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
